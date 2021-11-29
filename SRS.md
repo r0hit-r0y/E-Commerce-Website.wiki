@@ -523,6 +523,7 @@ So that I can manage time to receive my products.
 ⮚	**Confirmation:**
 
 ●	After purchasing products user will get confirmation message
+
 ●	 Users will get the updates of the delivery.
 
 
@@ -540,6 +541,237 @@ So that, I can know more about the products.
 ⮚	**Confirmation**:
 
 ●	For every product, there will be a products reviews section as well as there will be comment sections.
+
+# Chapter 5
+## Other Non-Functional Requirements
+### 5.1 Performance Requirements
+
+The legal requirements of an application are the best place to start when defining performance goals. Many software-as-a-service programs, in particular, include a Service Level Agreement that lays out the expected uptime and other performance requirements. These are the very minimal standards that an application must meet in order to be accepted.
+
+Beyond legal standards, Google advises that web apps launch in three seconds or less on both mobile and desktop platforms. The most difficult barrier to overcome is usually mobile devices. Instead of high-speed internet, they are assumed to have a 3G or 4G connection.
+
+From a user-experience standpoint, load time may also be divided down into multiple components. Because most online apps execute asynchronously in the browser, which complicates the definition of a page load, these breakdowns are crucial. Because each piece or server transaction may or may not be significant.
+
+The user sees the first text, color, or image during the First Contentful Paint (FCP).
+
+The point at which the interactive features of a page become fully functioning is known as the Time to Interactive (TTI).
+
+The first CPU idle is when the user interacts with the web page for the first time.
+
+These performance criteria should ideally be turned into assertions in a performance test suite that is executed before every merge into production. For example, you may demand page-load rates to comfortably exceed SLA criteria and average three seconds on important pathways.
+
+LoadNinja makes it simple to create load tests that include assertions and integrate them into your continuous integration (CI) workflows. Anyone can construct load tests in a web browser and execute them over thousands of cloud-based browser instances for the most accurate performance test results on the market thanks to record-and-replay features.
+
+
+### 5.2 Safety Requirements
+
+**PCI Compliance:**
+
+The PCI Security Standards Council is a global organization founded to develop, improve, and maintain payment account security standards. Its founding members include American Express, Discover Financial Services, JCB International, MasterCard, and Visa Inc.
+
+The members of this group collaborated to create the Payment Card Industry Data Security Standard (PCI DSS), which must be followed by all merchants and organizations that receive, store, or transfer credit card information. This is for a good reason: these rules ensure that all credit card data is safeguarded and sensitive information is kept safe during the transaction process.
+
+Tokenization is used by several firms to satisfy these guidelines:
+Tokenization is the process of replacing sensitive data, such as digits in a credit card number, with non-sensitive data, or tokens, so that it cannot be read. Because the tokenized information may only be detokenized to redeem the sensitive data under rigorous security measures, and the storage of tokens and payment card data must conform with PCI regulations, including the use of strong encryption, this is an effective method of encrypting data.
+
+There are many degrees of PCI compliance depending on how much money you're trading. Compliance is handled by several ecommerce systems for its businesses. Maintaining PCI compliance and ensuring that all stored credit card data is completely tokenized decreases the danger of this sensitive data being stolen and misused. All online shops must keep this information secure: if cardholder information is taken, their credit may be harmed, and they may lose credibility, money, and perhaps their business.
+
+**Secure Socket Layer (SSL) Certificate:**
+
+The SSL Certificate, which is also required by PCI, ensures that sensitive information transferred over the internet is encrypted and protected. When retailers or site visitors transmit data or information over the internet, it passes through several computers before reaching its target server. If information is not encrypted with an SSL Certificate at any stage in the chain, it might be stolen.
+
+What is the purpose of the certificate? It effectively renders all sensitive information — such as passwords, credit card numbers, and usernames — unreadable for everyone but the target server, preventing eavesdropping and identity theft.
+
+It's especially important for ecommerce retailers not only for security reasons, but also to establish trust with site visitors and potential customers: obtaining an SSL certificate essentially verifies an entity's credentials, certifying that they are who they say they are and that their site is safe to visit.
+
+Keep an eye out for changes in regulations, such as the recent switch from SHA1 to SHA2 encryption, to ensure that your organization remains compliant.
+
+**Use HTTPS instead of HTTP:**
+
+HTTPS, or Hypertext Transmission Protocol with Secure Sockets Layer, is an online data transfer protocol that should be used instead of HTTP on any pages that produce data. Once again, encryption is at the heart of the problem. Information is not encrypted when delivered over HTTP; instead, it is sent in plain text, allowing anybody to intercept it and view what has been sent.
+
+Furthermore, many buyers are aware of the security flaw and avoid ecommerce sites that use HTTP. This means that continuing to use HTTP might harm a retailer's security and business in the long run.
+
+It's worth noting, though, that HTTPS isn't required for every page of a website. Why? If shops strive to add it everywhere, their page load times will suffer, and their company will suffer as a result. Instead, HTTPS should only be used on sites that gather and store data, so that site users may feel safe submitting their data. This means you may bypass the homepage, about us page, and so forth.
+
+**Protection against DoS and DDOS attacks:**
+
+Denial of service (DoS) and distributed denial of service (DDOS) protection works to protect against denial of service and distributed denial of service assaults.
+
+Denial of Service (DoS) and Distributed Denial of Service (DDoS) attacks try to prohibit legitimate users from obtaining information or services by flooding a network with requests, so exceeding the capacity of the targeted system and preventing genuine requests from going through.
+
+**Invest in a Firewall:**
+
+A firewall, as the name implies, is a hardware or software device that acts as a wall or gateway between two or more networks, allowing traffic while preventing unauthorized or possibly harmful traffic from reaching the network or system. As if it were a real wall.
+It basically protects what's on the inside of a network from the outside, such as other networks or internet threats like backdoors and DDoS assaults. Because ecommerce websites receive a lot of inbound traffic, firewalls are required to safeguard them from hostile intrusion.
+
+### 5.3 Security Requirements
+
+**Switching to HTTPS**
+
+HTTPS (Hyper-Text Transfer Protocol Secure) is the secure version of HTTP, the system used to send information between a web browser and website.
+HTTP is fine. However, if you're logging into your bank or entering credit card information in a payment page, it's imperative that the URL is HTTPS. Otherwise, our sensitive data is at risk.
+While E-commerce sites and any others that deal with sensitive information (credit cards, social security numbers, financial data, etc.) are obvious candidates for secure transmissions, the truth is that ALL websites can benefit from being secured. HTTPS is a protocol to transfer encrypted data over the Web
+While E-commerce sites and any others that deal with sensitive information (credit cards, social security numbers, financial data, etc.) are obvious candidates for secure transmissions, the truth is that ALL websites can benefit from being secured.
+To secure a site's transmission , that site will need to use HTTPS — or HyperText Transfer Protocol with Secure Sockets Layer, or SSL. HTTPS is a protocol to transfer encrypted data over the Web. When someone sends us data of any kind, sensitive or otherwise, HTTPS keeps that transmission secure.
+There are two primary differences between an HTTPS and an HTTP connection work:
+
+●	HTTPS connects on port 443, while HTTP is on port 80.
+
+●	HTTPS encrypts the data sent and received with SSL, while HTTP sends it all as plain text.
+
+Most customers of online stores know that they should look for the "https" in the URL and to seek out the lock icon in their browser when they are making a transaction. If our storefront is not using HTTPS, we will lose customers and we will also possibly open ourself and our company up to serious liability should our lack of security compromise someone's private data. This is why pretty much any online store today is using HTTPS and SSL 
+Overall, using an SSL Certificate is the basic price of admission when it comes to online security these days and it seems it will only become more important as browsers begin to take action against HTTP sites.
+
+**Choosing A Secure Platform & Keep It Secure**
+
+There are loads of Ecommerce platforms to choose from these days. You need to be sure that your choice of Ecommerce platform not only performs how you want it to, but that it has a good reputation for security and updates itself regularly. Hackers are always looking for vulnerabilities in these tools so patches and security updates are constantly being made available.
+The key point here is to not just assume that once our site is live that it doesn’t need to be maintained and updated or that it’s the developer’s, designer’s or web hosting company’s responsibility.
+Ultimately, we are responsible for security and even if we are not a technical person, we need to be sure that someone on your team, whether internal or via a supplier or partner, is covering our back.
+Be sure to keep an eye on the software provider’s site to check for updates and be sure to ask our security expert that these are being applied to our site.
+
+**Secure our Admin Area**
+
+One of the simplest and cheapest ways to improve our site’s security is to protect our admin area.
+If we use a common Ecommerce platform like Magento or WooCommerce (based on WordPress), then they will have a default admin area. Just by changing this we can prevent most lazy hacks who will just be looking for easy targets.
+One really important point is to change the default administrator username. Hackers are looking for easy targets - if we use the default username like ‘admin’ then we’re a sitting duck. Make sure our login credentials are original and difficult to crack.
+Also we can restrict access to the admin area by setting up a ‘whitelist’ of IP addresses which our server administrator controls so that access to the admin area is only permitted to known IP addresses.
+Finally, set up our admin area to notify the administrator when a particular threshold has been passed, such as failed login attempts or login attempts from unknown IP addresses.
+These are surprisingly simple and cheap, but effective steps.
+
+**Backup our Data Regularly**
+
+ Data loss can happen due to hardware failure or simple human error (it happens).
+The simple fact is that we can never be too careful when it comes to backing up our data.  Our data is our property and therefore our responsibility.
+There are manual ways to backup your data, but the danger here is that it gets forgotten or you fall out of the habit of doing it regularly and the latest one available is from two or three months ago. That’s no use to anyone.
+The best solution is a fully set it and forget it automatic backup service. This means we can sleep safe in the knowledge that our data is backed up, safe and up to date.
+
+**Never Hold Client Card Data**
+
+Some Ecommerce platforms will come with the ability to accept your client’s card details and store them. This is something you should NEVER do.
+Not only is it bad practice, but it could land you a heavy fine if your systems are compromised.
+Ideally we should use the services of a payment gateway provider who provides this service for us and keeps the payments off our site. They have the highest levels of security for managing this type of sensitive data.
+If we are just starting out and we are on a tight budget then services like PayPal will allow us to hit the deck running and aside from anything, some customers just prefer to use PayPal so it’s good to give them the choice.
+Of course, it’s good practice to aim for Payment Card Industry Data Security Standard accreditation.
+To become PCI-DSS compliant, our website needs to guarantee the integrity of our customer’s financial data and we need to implement strong access control throughout our website.
+
+
+**Use a GeoLocation Anti-Fraud Software**
+
+Hacking is not a local issue - it’s global.
+Attempts to use stolen card details could involve cards being stolen in one part of the world, which are then sent electronically to the other side of the planet and used to try to perpetrate online fraud.
+Aside from the fact that we could lose revenue by sending out products for fake orders and start picking up chargebacks, the LAST thing we want  to be identified as a soft touch for fraudsters.
+One way of addressing this issue is to use a GeoLocation Anti Fraud tool. These tools provide a real-time fraud score, which is available to the merchant to determine the level of risk of any particular transaction.
+The algorithm looks at a  the IP Address number of criteria around of the order and takes into account popular cloaking methods, such as using proxies and compares this with its database of billions of transactions to create a unified Fraud Risk Score.
+If we’re unsure, it gives us the opportunity to either refund the order or run some further manual checks.
+
+**Create Manual Security Policies & Procedures**
+
+Never underestimate the effectiveness of solid manual procedures.
+For example, let’s take the example above where you receive an order that has a high Risk Score, but it looks OK to you.
+ We could do some further investigation. And this is where our Security Policies & Procedures should come into play.
+Even if the thought of processes and procedures gets us yawning, just consider that this could be as simple as phoning the client using the number provided. If they aren’t available, we could send an email asking for one or two pieces of identification.
+we just need to find the right solution for your circumstances.
+But also we can extend these to things like password policies and physical security, such as stolen or lost items like laptops that are used to access our system.
+
+**Multi Layered Security**
+
+There is no magic bullet that will secure our site; therefore, ideally we should look at several different layers of security.
+We could start with a firewall. We could use a physical firewall or a web application firewall depending on our budget. As a minimum, these offer a first line of defense against the most popular hacks, such as SQL injection or cross-site scripting.
+We can also enhance our site by using a Content Delivery Network (CDN), which is a geographically dispersed set of servers which store copies of our website’s pages.
+One security advantage of a CDN is that they ‘learn’ to recognize malicious traffic to prevent it from harming our site.
+Another advantage is that a CDN can prevent Distributed Denial of Service Attacks.
+
+**Wrap Up**
+
+Security is not free, but it’s cheaper than getting hacked.
+Ultimately, there is no one unified solution to make an Ecommerce site sound and secure.
+The optimum solution is one which takes into account the right choice of software and hosting platform and keeps everything up to date and secure.
+But also, be ready for bad news. Make sure we keep our site automatically backed up.
+Look at a layered approach by using different tools but also don’t forget that good old written procedures play an important role in keeping our site safe and secure.
+
+### 5.4 Software Quality Attributes
+
+Safety is paramount (and reliability). As a user, I want the system to be safe so that I can use it with confidence. However, security is not immediately apparent and must be represented in usability. If there is an outage, being honest about what happened is, in my opinion, the greatest way to rebuild the customer's trust.
+
+Usability. I want to feel at peace with the system as a user. I don't need anything flashy, just something practical that has the features that make me feel at ease with it. Usability also has an impact on overall security perceptions; for example, the email I receive to confirm a registration might give me a positive or negative image of the system, as can the way my credit card is shown (typically only the last digit), and so on. All of these facts about the system's usability can help me trust it more.
+
+Availability. As a user, I receive a very negative impression if the site is unavailable or unstable. Ascertain that you can reduce service quality and, at the very least, have a good page signaling scheduled maintenance or service saturation.
+
+Exercising (and response time). Only then would there be a performance. I don't want to have to wait too long, but I can wait a little if I get some information on what's going on.
+
+The other attributes are crucial for the e-commerce website's hosting firm. However, even if you don't have them, you might be able to succeed in the end. My own rating is as follows:
+
+Scalability. After that, retrofitting scalability is difficult. If the business is doing well, it's also critical to have a scalable design. It would be a shame to miss out on a commercial opportunity due to inadequate architecture.
+Robustness. If you don't want your hotline to get inundated with furious consumer calls, your system must be sturdy. Support that is available 24 hours a day, seven days a week may add up to an important role.
+
+Availability (and manageability). Keeping a system up and running may be costly if it necessitates a lot of administrative work. It's thus intriguing to see how much money may be saved on administration.
+Maintainability. Of course, keeping development costs low in the face of shifting requirements is desirable.
+
+### 5.5 Business Rule
+
+
+**#1 - Tell Me Where I Am**
+
+Whenever a user is navigating inside a store with more than 1 sub-level of navigation, it's critical to show them where in the site structure they are. This should be accomplished with headlines, sub-headers (when necessary) and breadcrumbs. Home > Category > Sub-cat > Product.
+
+**#2 - Let Me Remove Narrowing Options**
+
+When a user starts to "narrow" their navigation inside a particular category (in this case by selecting the designer "Ted Baker"), it's only right to allow them to remove those navigation selections rather than forcing the use of repetitive "back button" clicks.
+
+**#3 - Allow Me to Sort Every Which Way**
+
+The standards are "Price - low to high," "Price - high to low," "Popularity," aka "Best Selling," "Featured," "User Rating" (or "Editor Rating" if we don't have users rate products), and "New" or "Latest." We can eliminate "Featured" if you've got nothing to push, but all the other sorting options must exist (assuming it's possible to do so).
+
+**#4 - Show Me the Products**
+
+Unless we've got more than 200 products total in a sub-category, it's only right to offer the user the option of seeing every product on one page. Broadband has rendered the load time argument nearly irrelevant.
+
+**#5 - Refining Options Bring Joy**
+
+If we can provide the user with a useful refinement option, we've made their experience better. In the instance of sizing, this is particularly important, as users loathe finding that "perfect" piece of apparel, only to discover we don’t carry it in their size.
+
+**#6 - Tell Me What it Costs & What I'm Saving**
+
+Some product category pages show items without the detail users are craving. It's particularly important for discount sites (anything off MSRP helps conversions) to show pricing, but nearly every website can benefit from providing an extra bit of detail before the click to the product page. Tell them materials, give a tiny description or list the sizes/colors/options you have in stock.
+
+**#7 - Keep the Search Bar in Easy Reach**
+
+When a search has been performed, don't just show the search and the results, do like the engines and make the search bar front and center, while maintaining the user's query in the box for potential modification.
+
+**#8 - Give Me Search Refinement Options**
+
+we have an advanced searching system, or can allow users to select prices, options, colors, sizes, models. Users often rate "search" as the most frustrating part of many e-commerce sites .
+
+**#9 - Get as Close  (while staying relevant)**
+
+In the example above, eBay has done a masterful job showing which queries would have produced results. This advanced technique should be a wake-up call to others.
+
+**#10- Share the Critical "Fit" Information**
+
+Many products are designed to "fit" certain criteria, whether it's a laptop (in this case) or a human body (with clothes) or another piece of equipment (when compatibility matters). In every instance of potential matches, will show the critical information in the product details. 
+
+**#11 - Tell Me If You've Got It**
+
+There are still sites out there that let us click "add to cart" or even "checkout" before discovering the awful truth - no more of our SKU in stock. It's the kind of experience that will lead us to permanently switch e-tailers.
+
+**#12 - we Can Never Have Too Many Photos**
+
+Since we don't get to see the item in real life, photos, reviews, videos and even fancy, 3D interfaces (where appropriate) are invaluable to helping the user feel like they've "experienced" the product prior to purchase. One photo, from one angle, sent by the manufacturer to every online store doesn't cut it. 
+
+**#13- Let Me See Delivery Options**
+
+There is a certain subset of users that has to see the delivery options before they start shopping. Older generations often fit this stereotype, but those baby boomers still have a lot of online spending years to go. It's best to make the link obvious in the permanent navigation (it's most customarily at the bottom of each page).
+
+**#14 - If You Won't Send it To Me, Tell Me Who Will**
+
+For example, Ted Baker is refusing to sell me the $200 dress shoes I want, but what's worse is that he won't tell me who will ship them to his old colony. I ended up finding them on Amazon.com, eventually, but Ted's losing out on his commission with them by not providing the link (and if I wasn't so dedicated to the brand, he'd probably lose the sale, too).
+
+**#15 - Give All the Order Details ASAP**
+
+When we send out order confirmations, make sure to include all of the product details to reassure the buyer that they've selected properly. If I accidentally ordered the size 9 instead of size 8, I want to be able to fix it before the package arrives.
+Hopefully, these techniques will find their way to our e-commerce sites, and when they don't, we'll grab the project manager and point them to this blog post. Together, we'll make the Internet an even better place to shop.
+
 
 
 
