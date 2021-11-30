@@ -1,4 +1,4 @@
-### User Case Name: Home
+### Use Case Name: Home
 
 **Actor**: User
 
@@ -278,7 +278,7 @@
 3. Exception: No products available
  
 
-### User Case Name: Payment
+### Use Case Name: Payment
 
 **Actor**: User
 
