@@ -1,3 +1,30 @@
+### Use Case Name: Sign-in & Sign up
+
+**Actor**: User, Admin
+
+**Scenario**:
+
+1. 	 New users need to sign up.
+2. 	Users need to sign in for smooth safely use of the system
+3. 	 Admin must sign in to take control of the system. 
+
+**Exception**:
+
+1. 	Required page not found.
+2. 	No database connection.
+
+**Precondition**:
+
+1. 	Users must have a stable internet connection.
+2. 	Users have to log in to the system.
+
+**Postcondition**:
+
+1. 	Successful: successfully login. 
+2. 	Unsuccessful: username or password incorrect. 
+3. 	Exception: Try again.
+
+
 ### Use Case Name: Home
 
 **Actor**: User
@@ -24,6 +51,32 @@
 
 1. Successful: Show the homepage.
 2. Unsuccessful: Can't log in or register for invalid information.
+3. Exception: Error 404
+
+### Use Case Name: User Dashboard
+
+**Actor**: User
+
+**Scenario**:
+
+1. Users can view this option on the home page in the name of "My Account".
+2. User can view his details in it which were used during registering his account.
+3. Users can change their information.
+
+
+**Exception**:
+
+1. Error 404
+
+**Precondition**:
+
+1. User has to have an account.
+2. Stable internet.
+
+**Postcondition**:
+
+1. Successful: Show user dashboard with all user information.
+2. Unsuccessful: The dashboard is not loading.
 3. Exception: Error 404
 
 ### Use case name: Products
@@ -305,31 +358,56 @@
 2. Unsuccessful: Payment failed!
 3. Exception: Error 404
 
-### Use Case Name: User Dashboard
+### Use Case Name: Shipping information
+
+**Actor**: User
+
+**Scenario**: 
+
+1. 	Users need to set the shipping address.
+2. 	Users can view the shipping information
+3. 	Admin update the shipping information.
+
+**Exception**:
+
+1. 	Shipping information not updated yet.
+
+**Precondition**:
+
+1. 	Users must have a stable internet connection.
+2. 	Users must confirm the shipping address.
+3.         Admin will confirm shipping information.
+
+**Postcondition**:
+
+1. 	Successful: Your shipping is under the process of delivery. 
+2. 	Unsuccessful: shipping address is not valid. 
+3. 	Exception: Refresh for the updates.
+
+### Use Case Name: Reviews
 
 **Actor**: User
 
 **Scenario**:
 
-1. Users can view this option on the home page in the name of "My Account".
-2. User can view his details in it which were used during registering his account.
-3. Users can change their information.
-
+1. 	Users can review the products. 
+2. 	Users can make comments on particular products after passing that particular product.
 
 **Exception**:
 
-1. Error 404
+1. 	Reviews not found.
+2. 	This category of products has been sold yet.
 
 **Precondition**:
 
-1. User has to have an account.
-2. Stable internet.
+1. 	Users can review before purchasing a product. 
+2. 	Users must buy products for commenting upon products.
 
 **Postcondition**:
 
-1. Successful: Show user dashboard with all user information.
-2. Unsuccessful: The dashboard is not loading.
-3. Exception: Error 404
+1. 	Successful: User can easily understand the product quality
+2. 	Unsuccessful: review not available
+3.    Exception: This category of products has been sold yet
 
 
 
