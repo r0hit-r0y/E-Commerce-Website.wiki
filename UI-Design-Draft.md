@@ -1,5 +1,22 @@
 # User Interface
 
+
+***
+### Registration/ Sign Up
+
+***
+![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/main/wiki%20images/Resistration.jpeg)
+
+***
+### Sign-in
+
+***
+![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/main/wiki%20images/Sign_in.jpeg)
+
+
+
+
+
 ***
 ### User-Dashboard
 
@@ -82,3 +99,16 @@
 ***
 
 ![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/main/wiki%20images/Payment.png)
+
+***
+
+### Shipping Information
+
+***
+![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/main/wiki%20images/Shipping_info.jpeg)
+
+***
+### Reviews
+
+***
+![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/main/wiki%20images/reviews.jpeg)
