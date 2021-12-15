@@ -333,90 +333,79 @@ New arrivals are dynamic price schemes used to entice people to purchase things.
 
 ### 4.6 Special Offers
 
-**4.6.1 Description and Priority**
+**4.6.1 Functional Requirements**
 
-Special offers are short-term price schemes used to entice people to purchase things. The website's additional functionality will be accessible only once users’ login into their accounts.
+⮚**As a user**
 
-**4.6.2 Stimulus/Response Sequences**
+  **I need to** check special offers on available products
 
-⮚	The users have to login to their accounts and then on the landing page, he/she should click on the “Special Offers” button.
-
-⮚	Then a new page will pop up, and there users can see various offers on different types of products.
-
-⮚	To avail the offer, users have to select on the specific offer and click on the submit button.
-
-**4.6.3 Functional Requirements**
-
-⮚	**As a user**, I need to check special offers on available products
-**So that** I can make a decision on buying products of my preference at a low price.
+  **So that,** I can make a decision on buying products of my preference at a low price.
 
 ⮚	**Confirmation**
 
-●	Users have to stay logged in while accessing the ‘Special Offers’ section.
+ 1. **Success:** The system will show:
 
-●	Users can select only one offer at a time.
+      a. **"x% Discount on the specific product"**
 
-●	After selecting the offer, users have to click on the submit button.
+      b. **"Buy 1 get 1 on selected product"**
+
+      c. **"Apply the voucher code to avail the offer"**
+
+ 2. **Failure:** The system will display:
+
+      a. **"No offer available currently"**
+
+      b. **"The voucher code has been expired"**
+       
 
 ### 4.7 Wish list
 
-**4.7.1 Description and Priority**
+**4.7.1 Functional Requirements**
 
-Customers can utilize the Wish list feature to create customised collections of commodities they prefer to obtain and preserve them in their user account for future reference. Users can see the list by ascending order.
+⮚**As a user**
 
-**4.7.2 Stimulus/Response Sequences**
+  **I need to** use the wish list option to customize the products I like
 
-⮚	The users have to login to their accounts and then on the landing page, he/she should click on the products they prefer.
-
-⮚	After clicking on the specific products, the users can see the Wish list icon. 
-
-⮚	They can click on the wish list icon, and the product will be added on their wish list account.
-
-⮚	In the dashboard menu, there is a Wish list button to check the products which the users have listed.
-
-**4.7.3 Functional Requirements**
-
-⮚	As a user, I need to use wish list option to customize the products I like
-So that, I can easily access to the list and buy them when I have money
+  **So that,** I can easily access to the list and buy them when I have money
 
 ⮚	**Confirmation**
 
-●	Users have to click on the wish list icon on the products they like.
+1. **Success:** The product has been wish-listed
 
-●	Users can delete any product from the list whenever they want to.
+     a. **"Wish-listed product will appear in the wish-list section"**
 
-●	Users can customize the list in any order.
+     b. **"Click on the delete button to remove any product from wish-list"**
+
+
+2. **Failure:** The system will display:
+
+     a. **"No product is available currently"**
+
 
 ### 4.8 Find-in-Store
 
-**4.8.1 Description and Priority**
+**4.8.1 Functional Requirements**
 
-Its function is to match the user's search queries with the items on the site to identify the products the customer is seeking for. It sorts the items depending on customer searches. All information is linked with product recommendations, regardless of product name, colour, size, or code.
+⮚**As a user**
 
-**4.8.2 Stimulus/Response Sequences**
+  **I want to** be able to use Find-in-Store 
 
-⮚	The users have to login to their accounts and then on the landing page, he/she should click on the “Find-in-Store” button.
-
-⮚	Then users have put some keywords based on what they are looking for, such as: warm clothes, jeans, red shirt etc.
-
-⮚	After putting the keyword, the user has to click on the search icon.
-
-⮚	Then a new page will open with the products that the users have searched for.
-
-**4.8.3 Functional Requirements**
-
-⮚	As a user, I want to be able to use Find-in-Store 
-So that I can search exactly the products which I am looking for.
+  **So that,** I can search exactly the products which I am looking for.
 
 ⮚	**Confirmation**
 
-●	Users have to give valid keywords in order to search the products.
+1. **Success:** The system will show:
 
-●	If the users give invalid keywords, then the search result will be null.
+     a. **"These are the search results against your given keywords"**
 
-●	Users have to wait a few seconds to see the search results.
+     b. **"Click on the next button to view more related products"**
 
-●	Users can view the related product information.
+
+2. **Failure:** The system will display:
+
+     a. **"Keywords do not match"**
+
+     b. **"The product is not available"**
 
 ### 4.9 Men Section
 
