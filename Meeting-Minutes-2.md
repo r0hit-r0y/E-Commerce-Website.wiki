@@ -29,6 +29,7 @@
 | Use case details| TAS, RR, SA, MSA, FHH| 30/11/2021    |
 |Create a Draft UI Design for "Home Page" Use Case|SA|	30/11/2021|
 |Create a Draft UI Design for "User Dashboard" Use Case|SA|	30/11/2021|
+|Create a Draft UI Design for "Payment" Use Case|SA|	30/11/2021|
 |Create a Draft UI Design for "New Arrivals" Use Case|MSA|	30/11/2021|
 |Create a Draft UI Design for "Men’s Section" Use Case| MSA |	30/11/2021|
 |Create a Draft UI Design for "Kid’s Section" Use Case|MSA|	30/11/2021|
