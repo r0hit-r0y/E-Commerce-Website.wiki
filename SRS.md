@@ -263,41 +263,45 @@ So that I can buy my products safely.
 
 ### 4.2 Home
 
-**4.2.1 Description and Priority**
+⮚	**As a user** 
 
-The landing page or home page for our E-Commerce website. We will be using HTML, CSS & JS to build our home page and the data on our home page will be stored through the database and we will do the framework with Django and other pages will be connected through the backend which will be coded with python or equivalent programming language. (Whatever makes the backend work easy). The home page is the main page after the sign-up or login page. A customer can have an overview of the home page of our E-Commerce.
+**I want** to be able to see home page.
 
-**4.2.2 Stimulus/Response Sequences**
+**So that**, I can overview the website.
 
--	First, the user has to log in to see the home page.
--	If the user hasn’t any account then he has to sign up for one.
--	After putting the user’s user name and password he will be redirected to the home page.
+⮚	**Confirmation**
 
-**4.2.3 Functional Requirements**
+1. **Success**: The system will show:
 
--	Without the home page a user can use the website.
--	Home where a user can have an overview of the whole page.
+a) "Welcome to Elemon"
+b) "START SHOPPING NOW!"
+
+2. **Failure**: The system will show:
+
+a) "In Maintenance"
+b) "Page expired"
+c) "The Page Took Too Much Time To Response"
+
 
 ### 4.3 User Dashboard
 
-**4.3.1 Description and Priority**
+⮚	**As a user**
 
-User dashboard is a part where information of an user is stored which can be used while making payment or making the address or many other works. A user dashboard can have my profile, my wishlist, my cart, my orders, address book etc.
+**I want** to see my full profile.
 
-**4.3.2 Stimulus/Response Sequences**
+**So that**, I can trace if my order is being place perfectly and my given information is correct.
 
--	From home the user can find the option user dashboard.
--	Selecting the option will take the user to the user dashboard interface.
+⮚	**Confirmation**
 
+1. **Success**: The system will show:
 
+a) "My Account"
 
-**4.3.3 Functional Requirements**
+2. **Failure**: The system will show:
 
--	**My Profile**: My Profile allows customers to access and change their profile information. Customers can change or alter their passwords at any time.
--	**My Wish list**: Customers may add any product they desire to buy in the future to their wish list.
--	**My Cart**: Customers may view the full product they've placed in their basket, but they haven't finished the checkout process.
--	**My Orders**: Customers may see a list of all the orders they've made. Customers may see a list of all their previous orders. Customers may view or download their orders' invoices. My Orders also allows customers to track their orders. To track orders, customers must enter their Tracking Number.
--	**Address Book**: Users can add as many addresses as they want. Users can change the default address and amend existing addresses.
+a) "Your account info has been hidden. Please contact support for more detail."
+b) "No data found!"
+
 
 ### 4.4 Products
 
@@ -473,27 +477,24 @@ After the COVID-19 pandemic, grocery eCommerce became an essential part of the f
 
 ### 4.13 Payment:
 
-**4.3.1 Description and Priority**
+⮚	**As a user**
 
-After a customer has completed the Review and Confirm phases for his order, he'll go on to the Payment stage. Payment can be made in a variety of ways: Visa, MasterCard, PayPal, and other credit cards are accepted (Client needs to provide Payment gateway API). If needed, the Stripe payment gateway will be used for card payments.
+**I want** to pay through the website.
 
-**4.3.2 Stimulus/Response Sequences**
+**So that**, I can buy my desired product.
 
--	When a user clicks on payment a new interface will appear.
+⮚	Confirmation 
 
--	Then the user has to select a payment method.
+1. **Success**: The system will show:
 
--	Then the user will be asked if he is sure to purchase.
+a) "Payment Successful!"
 
--	Then the user has to put in a card number etc.
+2. **Failure**: The system will show
 
--	After completing all steps the user has to click pay below.
+a) "Insufficient balance!"
+b) "Payment was unsuccessful"
+C) "Invalid Payment info"
 
-**4.3.3 Functional Requirements**
-
--	Payment is one of the important features and any user wishing to buy something can pay from the website and purchase his desired products. 
-
--	The payment feature can be found when a user clicks on the product.It can also be found when a product is added to the cart.
 
 ### 4.14 Shipping Information
 
