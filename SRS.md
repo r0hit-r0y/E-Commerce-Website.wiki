@@ -274,12 +274,15 @@ So that I can buy my products safely.
 1. **Success**: The system will show:
 
 a) "Welcome to Elemon"
+
 b) "START SHOPPING NOW!"
 
 2. **Failure**: The system will show:
 
 a) "In Maintenance"
+
 b) "Page expired"
+
 c) "The Page Took Too Much Time To Response"
 
 
@@ -300,6 +303,7 @@ a) "My Account"
 2. **Failure**: The system will show:
 
 a) "Your account info has been hidden. Please contact support for more detail."
+
 b) "No data found!"
 
 
@@ -492,7 +496,9 @@ a) "Payment Successful!"
 2. **Failure**: The system will show
 
 a) "Insufficient balance!"
+
 b) "Payment was unsuccessful"
+
 C) "Invalid Payment info"
 
 
