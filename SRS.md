@@ -479,7 +479,7 @@ The Kid's Section is a price scheme used to entice people to purchase things for
 After the COVID-19 pandemic, grocery eCommerce became an essential part of the food and beverage industry. For example, shoppers pushed the grocery chain, Kroger’s, into the top 10 companies for digital sales in the United States. Consumers around the globe turned to eCommerce to get their groceries during COVID-19 and many will keep ordering online for years to come.
 
 
-### 4.13 Payment:
+### 4.13 Payment
 
 ⮚	**As a user**
 
