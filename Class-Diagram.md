@@ -1,1 +1,1 @@
-![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/main/wiki%20images/schema%20diagram.png)
+![](https://github.com/r0hit-r0y/E-Commerce-Website/blob/Rohit's_Branch/wiki%20images/schema%20diagram.png)
